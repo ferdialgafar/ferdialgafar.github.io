@@ -1,9 +1,9 @@
 // FILE: data/works.js
 // Semua konten karya & sertifikat ada di sini. Edit teks/angka di file ini, bukan di HTML.
-// Cara menambah karya baru: salin satu objek, ganti id, cover, dan isi. Urutan array = urutan tampil.
+// Urutan array = urutan tampil. Angka disamakan dengan CV (Revisi 4).
 //
 // Skema karya  : { id, filter, title, category, role, desc, problem, process, result, metrics:[{value,label}],
-//                  cover, focus:'top'|'', cols(1-12), rows, icon, media:[...], links:[{label,url}] }
+//                  cover, focus:'top'|'', cols(1-12), rows, icon, media:[...], visit, links:[{label,url}] }
 // Tipe media   : { type:'drive', id:'<ID file Google Drive>' }  -> video (Drive harus "Anyone with the link")
 //                { type:'image', src:'assets/...', alt:'...' }
 (function () {
@@ -13,84 +13,135 @@
   var drive = function (id) { return { type: 'drive', id: id }; };
   var img = function (src, alt) { return { type: 'image', src: src, alt: alt || '' }; };
 
+  // ---- Aset Obrolan_Semenit (nama file persis seperti di assets/works; huruf besar/kecil berpengaruh di GitHub Pages) ----
+  var OB = {
+    tiktok: img('assets/works/Obrolan-semenit-tiktok.png', 'Profil TikTok @obrolan_semenit dengan serial drama AI dan motion graphic'),
+    instagram: img('assets/works/obrolan-semenit-instagram.png', 'Profil Instagram @obrolan_semenit dengan Reels serial drama AI'),
+    youtube: img('assets/works/obrolan-semenit-youtube.png', 'Channel YouTube Obrolan_Semenit dengan Shorts serial drama AI')
+  };
+  var OB_ROLE = 'Content Creator & Video Producer · @Obrolan_Semenit · Nov 2026 – sekarang';
+  var OB_PROBLEM = 'Penonton short-form video mudah berpindah, sehingga serial 60 detik membutuhkan hook yang kuat, alur yang konsisten, dan akhir episode yang membuat penonton ingin melihat episode berikutnya.';
+  var OB_PROCESS = 'Saya merencanakan serial lewat master production bible: logline, series bible 6 karakter, beat sheet, shot list, dan storyboard dengan struktur hook, konteks, konflik, twist, dan cliffhanger. Tiap episode dibuat dari 6 klip × 10 detik di Google Flow dengan konsistensi karakter dan lokasi, lalu diselesaikan lewat editing, subtitle, color grading, dan audio mixing. Konten didistribusikan ke tiga platform dengan hook, judul, caption, dan hashtag yang disesuaikan per platform.';
+  var OB_METRICS_TT = [
+    { value: '20', label: 'episode disiapkan' },
+    { value: '60 dtk', label: 'durasi per episode' },
+    { value: '2', label: 'format: drama AI & motion graphic' }
+  ];
+  var OB_METRICS = [
+    { value: '20', label: 'episode disiapkan' },
+    { value: '60 dtk', label: 'durasi per episode' },
+    { value: '9:16', label: 'format vertikal' }
+  ];
+
   window.FA.works = [
+    /* ===== KONTEN, baris 1: akun mandiri ===== */
     {
-      id: 'clipper', filter: 'konten', cols: 6, rows: 3, icon: 'arrow-up-right', focus: 'top',
+      id: 'clipper', filter: 'konten', cols: 4, rows: 3, icon: 'arrow-up-right', focus: 'top',
       title: 'Clipper konten viral & film',
       category: 'Konten · TikTok & Instagram',
-      role: 'Akun clipper pribadi @cliperpoint_ · 2026 – sekarang',
-      desc: 'Memilih momen terbaik dari video panjang, mengemasnya jadi klip pendek dengan hook yang kuat.',
+      role: 'Short-form Video Editor & Content Creator · @cliperpoint_ · Juni 2026 – sekarang',
+      desc: 'Mengemas video panjang menjadi klip vertikal singkat dengan CapCut, lengkap dengan hook dan judul yang kuat.',
       problem: 'Banyak orang tidak sempat menonton video panjang seperti podcast, film, dan acara, padahal momen pentingnya menarik untuk dibagikan.',
-      process: 'Saya memilih momen terbaik dari video panjang, mengeditnya dengan CapCut (potong, teks judul, hook), lalu mengunggahnya secara konsisten di TikTok dan Instagram. Ide hook dan judul saya brainstorming dengan Gemini AI dan Claude AI, dan saya mengikuti campaign clipping di Clippo, Weffluence, dan Ternak Clip.',
-      result: 'Akun tumbuh secara organik dari nol, tanpa iklan berbayar. Video terbaik mencapai 151,4 ribu views dan satu Reels Instagram menembus 14.026 tayangan.',
+      process: 'Saya mengemas video berdurasi panjang menjadi klip vertikal yang singkat dengan CapCut: memotong di momen paling kuat, menulis teks judul dan hook, lalu mengunggah secara konsisten di TikTok dan Instagram. Saya merumuskan hook dan judul yang memancing rasa penasaran, dibantu brainstorming dengan Gemini AI dan Claude AI, dan mengikuti campaign clipping di Clippo, Weffluence, dan Ternak Clip.',
+      result: 'Akun tumbuh secara organik dari nol, tanpa iklan berbayar, hingga 518 pengikut dan 7.820 suka. Video terbaik mencapai 159,3 ribu views di TikTok dan satu Reels Instagram menembus 14.026 tayangan.',
       metrics: [
-        { value: '151,4K', label: 'views video terbaik' },
-        { value: '515', label: 'pengikut TikTok' },
-        { value: '7,5K', label: 'suka' },
+        { value: '159,3K', label: 'views video terbaik' },
+        { value: '518', label: 'pengikut TikTok' },
+        { value: '7,8K', label: 'suka' },
         { value: '14K', label: 'tayangan Reels' }
       ],
-      cover: 'assets/works/cover-clipper.webp',
-      media: [img('assets/works/cover-clipper.webp', 'Profil TikTok @cliperpoint_ dengan 515 pengikut dan 7.573 suka')],
+      cover: 'assets/works/cliperpoint-baru.png',
+      media: [img('assets/works/cliperpoint-baru.png', 'Profil TikTok @cliperpoint_ dengan 518 pengikut dan 7.820 suka')],
       visit: 'TikTok',
       links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@cliperpoint_' }]
     },
     {
-      id: 'outfit', filter: 'konten', cols: 6, rows: 3, icon: 'arrow-up-right', focus: 'top',
+      id: 'outfit', filter: 'konten', cols: 4, rows: 3, icon: 'arrow-up-right', focus: 'top',
       title: 'Affiliate fashion dengan tokoh virtual AI',
       category: 'Konten · TikTok Shop',
-      role: 'Akun affiliate @OutfitAtMeiraa_ (tokoh virtual buatan AI) · 2026 – sekarang',
+      role: 'Akun affiliate @OutfitAtMeiraa_ (tokoh virtual buatan AI) · Juni 2026 – sekarang',
       desc: 'Konten OOTD dan styling tips tanpa model dan lokasi: video dibuat dengan AI, dipasangkan ke keranjang kuning.',
       problem: 'Pembeli online sulit membayangkan padu padan outfit sebelum membeli, sementara produksi konten fashion dengan model dan lokasi membutuhkan biaya dan waktu.',
-      process: 'Saya merancang konsep konten OOTD dan styling tips, membuat video dengan tokoh virtual memakai Google Flow dan Gemini AI, lalu mengeditnya dengan CapCut (transisi, teks, efek visual). Konten dipasangkan dengan keranjang kuning TikTok Shop dan diunggah secara konsisten.',
-      result: 'Akun tumbuh secara organik hingga 952 pengikut dan 5,9 ribu suka, sepenuhnya dengan konten buatan AI, tanpa biaya model dan produksi lapangan. Tokoh di akun ini adalah karakter virtual, bukan orang sungguhan.',
+      process: 'Saya merancang konsep konten OOTD dan styling tips, memproduksi video dengan tokoh virtual memakai Google Flow dan Gemini AI, lalu mengeditnya dengan CapCut (transisi, teks, efek visual). Produk fashion dipasangkan lewat keranjang kuning TikTok Shop dan konten diunggah secara konsisten.',
+      result: 'Akun tumbuh secara organik hingga 937 pengikut dan 5.908 suka, tanpa biaya model dan produksi lapangan. Tokoh di akun ini adalah karakter virtual buatan AI, bukan orang sungguhan.',
       metrics: [
-        { value: '952', label: 'pengikut TikTok' },
+        { value: '937', label: 'pengikut TikTok' },
         { value: '5,9K', label: 'suka' },
         { value: 'Rp0', label: 'biaya model & lokasi' }
       ],
-      cover: 'assets/works/cover-outfit.webp',
-      media: [img('assets/works/cover-outfit.webp', 'Profil TikTok @OutfitAtMeiraa_ dengan 952 pengikut dan deretan video outfit')],
+      cover: 'assets/works/outfit-at-meira-baru.png',
+      media: [img('assets/works/outfit-at-meira-baru.png', 'Profil TikTok @OutfitAtMeiraa_ dengan 937 pengikut dan deretan video outfit')],
       visit: 'TikTok',
       links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@almeiravalerianareswari_' }]
     },
     {
-      id: 'fakta', filter: 'konten', cols: 6, rows: 3, icon: 'arrow-up-right', focus: 'top',
-      title: 'Motion graphic: fakta unik & isu viral',
-      category: 'Konten · Motion Graphic',
-      role: 'Proyek pribadi @ghaffarfaktaunik · 2026 – sekarang',
-      desc: 'Video vertikal 60 detik dari naskah, storyboard, voice-over, sampai sound design.',
-      problem: 'Isu viral cepat berlalu dan sering disampaikan dalam bentuk panjang yang membosankan. Saya ingin menyajikannya padat, jelas, dan enak ditonton sampai habis.',
-      process: 'Saya merancang konsep dan naskah per video, lalu membuat storyboard dan production bible per adegan. Voice-over dibuat dengan ElevenLabs dan aset visual dengan Gemini AI, dirangkai menjadi video 9:16 dengan animasi parallax, kinetic typography yang sinkron dengan narasi, transisi sinematik, dan sound design (BGM, efek suara, mixing sekitar -14 LUFS). Claude AI dan Gemini AI membantu brainstorming hook dan naskah; fakta selalu diperiksa sebelum tayang.',
-      result: 'Delapan video bertema fakta unik dan isu terkini sudah terbit dengan identitas visual yang konsisten (palet warna, logo, gaya subtitle). Akun ini masih tahap awal; fokus proyek ini adalah kualitas produksi dari naskah sampai audio.',
-      metrics: [
-        { value: '8', label: 'video terbit' },
-        { value: '9:16', label: 'format, 60 detik' },
-        { value: '-14', label: 'LUFS target mixing' }
-      ],
-      cover: 'assets/works/cover-fakta.webp',
-      media: [img('assets/works/cover-fakta.webp', 'Profil TikTok @ghaffarfaktaunik dan tiga contoh video motion graphic')],
-      visit: 'TikTok',
-      links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@ghaffarfaktaunik' }]
-    },
-    {
-      id: 'gosh', filter: 'konten', cols: 6, rows: 3, icon: 'arrow-up-right', focus: 'top',
+      id: 'gosh', filter: 'konten', cols: 4, rows: 3, icon: 'arrow-up-right', focus: 'top',
       title: 'Live streaming di GOSH Live',
       category: 'Konten · Live Streaming',
-      role: 'Host live streaming game dengan OBS · 2026 – sekarang',
+      role: 'Host live streaming game dengan OBS · Sep – Nov 2026',
       desc: 'Siaran rutin dengan jadwal konsisten: 70+ jam dalam 20 hari efektif, melampaui target 60 jam.',
       problem: 'Program streaming GOSH Live menuntut siaran rutin dengan target 60 jam dalam 20 hari efektif dan 50 penonton per hari, sehingga saya perlu membangun audiens dari nol dengan jadwal yang konsisten.',
       process: 'Saya menyiarkan game secara rutin memakai OBS, mengatur jadwal siaran, dan berinteraksi dengan penonton lewat kolom chat. Jam siaran dan pertumbuhan pengikut saya pantau lewat dashboard analisis GOSH.',
-      result: 'Menyelesaikan lebih dari 70 jam siaran dalam 20 hari efektif dan mengumpulkan 183 pengikut. Rekaman siaran terbaik ditonton 9.033 kali.',
+      result: 'Menyelesaikan lebih dari 70 jam siaran dalam 20 hari efektif dan mengumpulkan 180+ pengikut. Rekaman siaran terbaik ditonton 9.000+ kali. Program ini sudah berakhir pada November 2026.',
       metrics: [
         { value: '70+', label: 'jam siaran / 20 hari' },
-        { value: '183', label: 'pengikut' },
+        { value: '180+', label: 'pengikut' },
         { value: '9K+', label: 'tayangan replay terbaik' }
       ],
       cover: 'assets/works/cover-gosh.webp',
-      media: [img('assets/works/cover-gosh.webp', 'Profil GOSH Live dengan 183 pengikut dan rekaman siaran')],
+      media: [img('assets/works/cover-gosh.webp', 'Profil GOSH Live dengan 180+ pengikut dan rekaman siaran')],
       visit: 'GOSH Live',
       links: [{ label: 'Buka profil GOSH Live', url: 'https://gosh.com/profile/Verday_KNJ05' }]
     },
+
+    /* ===== KONTEN, baris 2: Obrolan_Semenit, satu kartu per platform ===== */
+    {
+      id: 'obrolan-tiktok', filter: 'konten', cols: 4, rows: 3, icon: 'images', focus: 'top',
+      title: 'Obrolan_Semenit di TikTok',
+      category: 'Konten · TikTok',
+      role: OB_ROLE,
+      desc: 'Serial drama vertikal AI “Bayang di Balik Cakra” dan motion graphic fakta serta isu populer, 60 detik per video.',
+      problem: OB_PROBLEM,
+      process: OB_PROCESS,
+      result: 'Episode 1–20 sudah disiapkan lewat shooting script dan production plan lengkap; serial drama dan motion graphic tayang berdampingan di akun TikTok @obrolan_semenit.',
+      metrics: OB_METRICS_TT,
+      cover: 'assets/works/Obrolan-semenit-tiktok.png',
+      media: [OB.tiktok, OB.instagram, OB.youtube],
+      visit: 'TikTok',
+      links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@obrolan_semenit' }]
+    },
+    {
+      id: 'obrolan-instagram', filter: 'konten', cols: 4, rows: 3, icon: 'images', focus: 'top',
+      title: 'Obrolan_Semenit di Instagram Reels',
+      category: 'Konten · Instagram Reels',
+      role: OB_ROLE,
+      desc: 'Serial drama AI dan motion graphic yang sama, dikemas sebagai Reels 9:16 dengan hook dan caption untuk Instagram.',
+      problem: OB_PROBLEM,
+      process: OB_PROCESS,
+      result: 'Konten yang sama didistribusikan ke Instagram Reels dengan hook, caption, dan hashtag yang disesuaikan untuk audiens Instagram.',
+      metrics: OB_METRICS,
+      cover: 'assets/works/obrolan-semenit-instagram.png',
+      media: [OB.instagram, OB.tiktok, OB.youtube],
+      visit: 'Instagram',
+      links: [{ label: 'Buka akun Instagram', url: 'https://www.instagram.com/obrolan_semenit/' }]
+    },
+    {
+      id: 'obrolan-youtube', filter: 'konten', cols: 4, rows: 3, icon: 'images', focus: 'top',
+      title: 'Obrolan_Semenit di YouTube Shorts',
+      category: 'Konten · YouTube Shorts',
+      role: OB_ROLE,
+      desc: 'Serial drama AI dan motion graphic yang sama, tayang sebagai YouTube Shorts dengan judul dan hashtag yang disesuaikan.',
+      problem: OB_PROBLEM,
+      process: OB_PROCESS,
+      result: 'Konten yang sama didistribusikan ke YouTube Shorts dengan judul, caption, dan hashtag yang disesuaikan untuk audiens YouTube.',
+      metrics: OB_METRICS,
+      cover: 'assets/works/obrolan-semenit-youtube.png',
+      media: [OB.youtube, OB.tiktok, OB.instagram],
+      visit: 'YouTube',
+      links: [{ label: 'Buka channel YouTube', url: 'https://www.youtube.com/@Obrolan_Semenit' }]
+    },
+
+    /* ===== VIDEO & IKLAN / EVENT / BRAND & WEB ===== */
     {
       id: 'goodday', filter: 'video', cols: 5, rows: 3, icon: 'play', focus: '',
       title: 'Film iklan “Good Day x Zombie”',
@@ -136,7 +187,7 @@
       links: [{ label: 'Buka video di Google Drive', url: 'https://drive.google.com/file/d/1pf6agUkb8dIFWc4nW_HA2dUhTqr7UzhT/view' }]
     },
     {
-      id: 'indihome', filter: 'video', cols: 5, rows: 2, icon: 'play', focus: '',
+      id: 'indihome', filter: 'video', cols: 5, rows: 3, icon: 'play', focus: '',
       title: 'Kampanye digital IndiHome Telkom Indonesia',
       category: 'Video & Iklan',
       role: 'Proyek kampus · 2024 – 2025 · konsep hingga pengambilan gambar',
@@ -153,18 +204,18 @@
       links: [{ label: 'Buka video di Google Drive', url: 'https://drive.google.com/file/d/1womdiQTelOfidkqQ3jRE4vsfeLp-82BJ/view' }]
     },
     {
-      id: 'niagamas', filter: 'brand', cols: 7, rows: 2, icon: 'images', focus: '',
+      id: 'niagamas', filter: 'brand', cols: 7, rows: 3, icon: 'images', focus: '',
       title: 'Identitas brand & website perusahaan',
       category: 'Brand & Web',
-      role: 'Digital Marketing & Web Developer Intern · PT Niagamas Setiausaha & PT Power Elektrika Nusantara · Nov 2025 – Agu 2026',
-      desc: 'Dua website dari nol dan satu set materi identitas brand yang konsisten.',
+      role: 'Digital Marketing Intern · PT Niagamas Setiausaha & PT Power Elektrika Nusantara · Nov 2025 – Mei 2026',
+      desc: 'Satu set materi identitas brand yang konsisten dan dua website perusahaan dengan bantuan AI.',
       problem: 'Kedua perusahaan membutuhkan kehadiran digital yang rapi, materi identitas brand yang konsisten, dan dokumentasi kegiatan yang tertata untuk mendukung pemasaran dan laporan internal.',
-      process: 'Saya merancang dan membangun dua website perusahaan dari nol dengan HTML, CSS, dan JavaScript. Saya mendesain kalender, kemeja korporat, banner “Sekilas Info Tentang PT Niagamas Setiausaha” untuk Facebook dan Instagram, spanduk, kartu nama, dan proposal dengan gaya visual yang seragam di Canva. Kegiatan perusahaan saya dokumentasikan dalam bentuk foto dan catatan sebagai bahan laporan internal.',
-      result: 'Dua website perusahaan selesai, seluruh aset identitas brand selesai, dan dokumentasi kegiatan diserahkan sebagai bahan laporan internal perusahaan.',
+      process: 'Saya mendesain kalender, kemeja korporat, banner “Sekilas Info Tentang PT Niagamas Setiausaha” untuk Facebook dan Instagram, spanduk, kartu nama, dan proposal dengan gaya visual yang seragam di Canva. Kegiatan perusahaan saya dokumentasikan dalam bentuk foto dan catatan sebagai bahan konten dan laporan internal. Saya juga membuat dua website perusahaan dengan bantuan AI untuk mendukung kebutuhan promosi digital.',
+      result: 'Seluruh aset identitas brand selesai, dua website perusahaan selesai, dan dokumentasi kegiatan diserahkan sebagai bahan laporan internal perusahaan.',
       metrics: [
         { value: '2', label: 'website perusahaan' },
         { value: '6', label: 'jenis aset brand' },
-        { value: '9 bln', label: 'masa magang' }
+        { value: '6 bln', label: 'masa magang' }
       ],
       cover: 'assets/img/niagamas-banner.webp',
       media: [
