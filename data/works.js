@@ -1,6 +1,6 @@
 // FILE: data/works.js
 // Semua konten karya & sertifikat ada di sini. Edit teks/angka di file ini, bukan di HTML.
-// Urutan array = urutan tampil. Angka disamakan dengan CV (Revisi 4).
+// Urutan array = urutan tampil. Angka disamakan dengan CV terbaru.
 //
 // Skema karya  : { id, filter, title, category, role, desc, problem, process, result, metrics:[{value,label}],
 //                  cover, focus:'top'|'', cols(1-12), rows, icon, media:[...], visit, links:[{label,url}] }
@@ -15,21 +15,21 @@
 
   // ---- Aset Obrolan_Semenit (nama file persis seperti di assets/works; huruf besar/kecil berpengaruh di GitHub Pages) ----
   var OB = {
-    tiktok: img('assets/works/Obrolan-semenit-tiktok.png', 'Profil TikTok @obrolan_semenit dengan serial drama AI dan motion graphic'),
-    instagram: img('assets/works/obrolan-semenit-instagram.png', 'Profil Instagram @obrolan_semenit dengan Reels serial drama AI'),
-    youtube: img('assets/works/obrolan-semenit-youtube.png', 'Channel YouTube Obrolan_Semenit dengan Shorts serial drama AI')
+    tiktok: img('assets/works/Obrolan-semenit-tiktok.png', 'Profil TikTok @obrolan_semenit dengan animasi 3D dan motion graphic'),
+    instagram: img('assets/works/obrolan-semenit-instagram.png', 'Profil Instagram @obrolan_semenit dengan Reels animasi 3D'),
+    youtube: img('assets/works/obrolan-semenit-youtube.png', 'Channel YouTube Obrolan_Semenit dengan Shorts animasi 3D')
   };
   var OB_ROLE = 'Content Creator & Video Producer · @Obrolan_Semenit · Nov 2026 – sekarang';
-  var OB_PROBLEM = 'Penonton short-form video mudah berpindah, sehingga serial 60 detik membutuhkan hook yang kuat, alur yang konsisten, dan akhir episode yang membuat penonton ingin melihat episode berikutnya.';
-  var OB_PROCESS = 'Saya merencanakan serial lewat master production bible: logline, series bible 6 karakter, beat sheet, shot list, dan storyboard dengan struktur hook, konteks, konflik, twist, dan cliffhanger. Tiap episode dibuat dari 6 klip × 10 detik di Google Flow dengan konsistensi karakter dan lokasi, lalu diselesaikan lewat editing, subtitle, color grading, dan audio mixing. Konten didistribusikan ke tiga platform dengan hook, judul, caption, dan hashtag yang disesuaikan per platform.';
+  var OB_PROBLEM = 'Penonton short-form video mudah berpindah, sehingga setiap video membutuhkan hook yang kuat, visual yang hidup, dan informasi yang akurat.';
+  var OB_PROCESS = 'Menghidupkan karakter 3D melalui rigging, lip-sync viseme sesuai voice-over, blocking gerak, kamera sinematik (dolly, orbit), lighting, dan render 1080×1920 30 fps, dibantu Claude AI, Antigravity, dan Google Flow. Merancang motion graphic berupa kinetic subtitle per kata, overlay UI berita, peta dan infografis, parallax, dan transisi, dengan safe zone agar teks tidak tertutup tombol aplikasi. Menyusun production bible (beat sheet, shot list, bible visual, karakter, dan audio) beralur hook hingga punchline; mengolah voice-over ElevenLabs, ducking BGM, SFX, dan mixing sekitar −14 LUFS. Memastikan akurasi lewat cek fakta dan QC, lalu mendistribusikan ke TikTok, YouTube Shorts, dan Instagram Reels dengan hook, judul, caption, dan hashtag khusus tiap platform.';
   var OB_METRICS_TT = [
-    { value: '20', label: 'episode disiapkan' },
-    { value: '60 dtk', label: 'durasi per episode' },
-    { value: '2', label: 'format: drama AI & motion graphic' }
+    { value: '24+', label: 'video diproduksi' },
+    { value: '3', label: 'platform distribusi' },
+    { value: '9:16', label: 'format vertikal' }
   ];
   var OB_METRICS = [
-    { value: '20', label: 'episode disiapkan' },
-    { value: '60 dtk', label: 'durasi per episode' },
+    { value: '24+', label: 'video diproduksi' },
+    { value: '3', label: 'platform distribusi' },
     { value: '9:16', label: 'format vertikal' }
   ];
 
@@ -43,15 +43,15 @@
       desc: 'Mengemas video panjang menjadi klip vertikal singkat dengan CapCut, lengkap dengan hook dan judul yang kuat.',
       problem: 'Banyak orang tidak sempat menonton video panjang seperti podcast, film, dan acara, padahal momen pentingnya menarik untuk dibagikan.',
       process: 'Saya mengemas video berdurasi panjang menjadi klip vertikal yang singkat dengan CapCut: memotong di momen paling kuat, menulis teks judul dan hook, lalu mengunggah secara konsisten di TikTok dan Instagram. Saya merumuskan hook dan judul yang memancing rasa penasaran, dibantu brainstorming dengan Gemini AI dan Claude AI, dan mengikuti campaign clipping di Clippo, Weffluence, dan Ternak Clip.',
-      result: 'Akun tumbuh secara organik dari nol, tanpa iklan berbayar, hingga 518 pengikut dan 7.820 suka. Video terbaik mencapai 159,3 ribu views di TikTok dan satu Reels Instagram menembus 14.026 tayangan.',
+      result: 'Akun tumbuh secara organik dari nol, tanpa iklan berbayar, hingga 505 pengikut dan 7.947 suka. Video terbaik mencapai 165,3 ribu views di TikTok dan satu Reels Instagram menembus 14.026 tayangan.',
       metrics: [
-        { value: '159,3K', label: 'views video terbaik' },
-        { value: '518', label: 'pengikut TikTok' },
-        { value: '7,8K', label: 'suka' },
+        { value: '165,3K', label: 'views video terbaik' },
+        { value: '505', label: 'pengikut TikTok' },
+        { value: '7,9K', label: 'suka' },
         { value: '14K', label: 'tayangan Reels' }
       ],
-      cover: 'assets/works/cliperpoint-baru.png',
-      media: [img('assets/works/cliperpoint-baru.png', 'Profil TikTok @cliperpoint_ dengan 518 pengikut dan 7.820 suka')],
+      cover: 'assets/works/Clipper-point-new.png',
+      media: [img('assets/works/Clipper-point-new.png', 'Profil TikTok @cliperpoint_ dengan 505 pengikut dan 7.947 suka')],
       visit: 'TikTok',
       links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@cliperpoint_' }]
     },
@@ -63,14 +63,14 @@
       desc: 'Konten OOTD dan styling tips tanpa model dan lokasi: video dibuat dengan AI, dipasangkan ke keranjang kuning.',
       problem: 'Pembeli online sulit membayangkan padu padan outfit sebelum membeli, sementara produksi konten fashion dengan model dan lokasi membutuhkan biaya dan waktu.',
       process: 'Saya merancang konsep konten OOTD dan styling tips, memproduksi video dengan tokoh virtual memakai Google Flow dan Gemini AI, lalu mengeditnya dengan CapCut (transisi, teks, efek visual). Produk fashion dipasangkan lewat keranjang kuning TikTok Shop dan konten diunggah secara konsisten.',
-      result: 'Akun tumbuh secara organik hingga 937 pengikut dan 5.908 suka, tanpa biaya model dan produksi lapangan. Tokoh di akun ini adalah karakter virtual buatan AI, bukan orang sungguhan.',
+      result: 'Akun tumbuh secara organik hingga 924 pengikut dan 5.814 suka, tanpa biaya model dan produksi lapangan. Tokoh di akun ini adalah karakter virtual buatan AI, bukan orang sungguhan.',
       metrics: [
-        { value: '937', label: 'pengikut TikTok' },
-        { value: '5,9K', label: 'suka' },
+        { value: '924', label: 'pengikut TikTok' },
+        { value: '5,8K', label: 'suka' },
         { value: 'Rp0', label: 'biaya model & lokasi' }
       ],
-      cover: 'assets/works/outfit-at-meira-baru.png',
-      media: [img('assets/works/outfit-at-meira-baru.png', 'Profil TikTok @OutfitAtMeiraa_ dengan 937 pengikut dan deretan video outfit')],
+      cover: 'assets/works/Meira-new.png',
+      media: [img('assets/works/Meira-new.png', 'Profil TikTok @OutfitAtMeiraa_ dengan 924 pengikut dan deretan video outfit')],
       visit: 'TikTok',
       links: [{ label: 'Buka akun TikTok', url: 'https://www.tiktok.com/@almeiravalerianareswari_' }]
     },
@@ -100,10 +100,10 @@
       title: 'Obrolan_Semenit di TikTok',
       category: 'Konten · TikTok',
       role: OB_ROLE,
-      desc: 'Serial drama vertikal AI “Bayang di Balik Cakra” dan motion graphic fakta serta isu populer, 60 detik per video.',
+      desc: 'Animasi 3D dan motion graphic 9:16: komedi, berita khayalan, edukasi, dan isu populer.',
       problem: OB_PROBLEM,
       process: OB_PROCESS,
-      result: 'Episode 1–20 sudah disiapkan lewat shooting script dan production plan lengkap; serial drama dan motion graphic tayang berdampingan di akun TikTok @obrolan_semenit.',
+      result: '24+ video diproduksi dari riset hingga tayang dan didistribusikan ke TikTok, YouTube Shorts, dan Instagram Reels.',
       metrics: OB_METRICS_TT,
       cover: 'assets/works/Obrolan-semenit-tiktok.png',
       media: [OB.tiktok, OB.instagram, OB.youtube],
@@ -115,10 +115,10 @@
       title: 'Obrolan_Semenit di Instagram Reels',
       category: 'Konten · Instagram Reels',
       role: OB_ROLE,
-      desc: 'Serial drama AI dan motion graphic yang sama, dikemas sebagai Reels 9:16 dengan hook dan caption untuk Instagram.',
+      desc: 'Animasi 3D dan motion graphic 9:16: komedi, berita khayalan, edukasi, dan isu populer.',
       problem: OB_PROBLEM,
       process: OB_PROCESS,
-      result: 'Konten yang sama didistribusikan ke Instagram Reels dengan hook, caption, dan hashtag yang disesuaikan untuk audiens Instagram.',
+      result: '24+ video diproduksi dari riset hingga tayang dan didistribusikan ke TikTok, YouTube Shorts, dan Instagram Reels.',
       metrics: OB_METRICS,
       cover: 'assets/works/obrolan-semenit-instagram.png',
       media: [OB.instagram, OB.tiktok, OB.youtube],
@@ -130,10 +130,10 @@
       title: 'Obrolan_Semenit di YouTube Shorts',
       category: 'Konten · YouTube Shorts',
       role: OB_ROLE,
-      desc: 'Serial drama AI dan motion graphic yang sama, tayang sebagai YouTube Shorts dengan judul dan hashtag yang disesuaikan.',
+      desc: 'Animasi 3D dan motion graphic 9:16: komedi, berita khayalan, edukasi, dan isu populer.',
       problem: OB_PROBLEM,
       process: OB_PROCESS,
-      result: 'Konten yang sama didistribusikan ke YouTube Shorts dengan judul, caption, dan hashtag yang disesuaikan untuk audiens YouTube.',
+      result: '24+ video diproduksi dari riset hingga tayang dan didistribusikan ke TikTok, YouTube Shorts, dan Instagram Reels.',
       metrics: OB_METRICS,
       cover: 'assets/works/obrolan-semenit-youtube.png',
       media: [OB.youtube, OB.tiktok, OB.instagram],

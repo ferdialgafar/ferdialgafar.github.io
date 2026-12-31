@@ -8,14 +8,14 @@
   var AUDIO_SRC = 'assets/audio/showreel.mp3';
 
   var SLIDES = [
-    { img: 'assets/img/appfair-2.webp', k: 'Digital Marketing × Teknologi', t: 'Ferdi Algafar', s: 'Content Creator & Digital Marketer dari Bekasi.' },
-    { img: 'assets/works/cover-clipper.webp', k: 'Organik, tanpa iklan berbayar', t: '151,4K views', s: 'Video terbaik dari akun clipper yang tumbuh dari nol.' },
+    { img: 'assets/img/appfair-2.webp', k: 'Digital Marketing × Teknologi', t: 'Ferdi Algafar', s: 'Digital Marketing, Creative Multimedia & AI Content Specialist.' },
+    { img: 'assets/works/Clipper-point-new.png', k: 'Organik, tanpa iklan berbayar', t: '165,3K views', s: 'Video terbaik dari akun clipper yang tumbuh dari nol.' },
     { img: 'assets/img/iklan-1.webp', k: 'Video & Iklan', t: 'Dari ide ke layar', s: 'Film iklan “Good Day x Zombie” dan kampanye IndiHome.' },
-    { img: 'assets/works/cover-fakta.webp', k: 'Motion Graphic', t: 'Naskah, suara, visual', s: 'Video 9:16 dengan voice-over, subtitle sinkron, dan sound design.' },
+    { img: 'assets/works/Obrolan-semenit-tiktok.png', k: 'Motion Graphic', t: 'Naskah, suara, visual', s: 'Video 9:16 dengan voice-over, subtitle sinkron, dan sound design.' },
     { img: 'assets/works/cover-gosh.webp', k: 'Live Streaming', t: '70+ jam siaran', s: 'Dalam 20 hari efektif di GOSH Live.' },
     { img: 'assets/img/appfair-4.webp', k: 'Event & Kemitraan', t: '20+ sponsor', s: 'Koordinator Sponsorship APP Fair 2025.' },
     { img: 'assets/img/niagamas-coding.webp', k: 'Teknologi', t: 'Konten + kode', s: 'Dua website perusahaan dan satu set identitas brand.' },
-    { img: 'assets/img/about-color.webp', k: 'Terbuka untuk magang', t: 'Mari berkolaborasi', s: 'ferdialghafurr87@gmail.com' }
+    { img: 'assets/img/about-color.webp', k: 'Terbuka untuk peluang kerja', t: 'Mari berkolaborasi', s: 'ferdialghafurr87@gmail.com' }
   ];
   var DUR = 6500;
 
